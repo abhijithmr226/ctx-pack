@@ -1,0 +1,20 @@
+﻿[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctx-pack"
+version = "1.0.0"
+description = "Zero-dependency CLI that packs any codebase into a secret-safe, token-budgeted Markdown or XML prompt for LLMs."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abhijith MR" }]
+keywords = ["llm", "claude", "chatgpt", "prompt-engineering", "context", "cli", "security", "python"]
+
+[project.scripts]
+ctx-pack = "ctx_pack.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/abhijithmr226/ctx-pack"
+Repository = "https://github.com/abhijithmr226/ctx-pack"
